@@ -1,0 +1,6 @@
+variable "vpc" {
+  
+}
+variable "subnet" {
+  
+}

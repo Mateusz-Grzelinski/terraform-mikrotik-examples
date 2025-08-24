@@ -1,0 +1,8 @@
+{
+    "Description": "My server VM",
+    "Format": "VMDK",
+    "UserBucket": {
+        "S3Bucket": "mikrotik-vm-holder-42a7c654-9b44-147a-ecb3-501d86e5a150",
+        "S3Key": "chr-7.19.3.vmdk"
+    }
+}

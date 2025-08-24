@@ -1,0 +1,11 @@
+.env
+*.pem
+*.hcl
+*.lock
+*.tfstate
+id_rsa
+*.pub
+*.backup
+.terraform
+*.info
+*.rendered.*
